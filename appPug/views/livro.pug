@@ -1,0 +1,109 @@
+extends layout 
+
+block content
+  .livro-container
+    .livro-hero
+      .hero-content
+        h1.livro-titulo Parthenon Místico
+        p.livro-subtitulo Uma Jornada pela Antiguidade e o Misticismo
+
+    .livro-content
+      .livro-grid
+        .livro-capa
+          .livro-image
+            svg(viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg")
+              // Fundo gradiente
+              defs
+                linearGradient#myGradient(x1="0%" y1="0%" x2="100%" y2="100%")
+                  stop(offset="0%" style="stop-color:#2c1850;stop-opacity:1")
+                  stop(offset="100%" style="stop-color:#1a0f2e;stop-opacity:1")
+              rect(width="200" height="300" fill="url(#myGradient)")
+              
+              // Parthenon simplificado
+              g(stroke="#d4af37" stroke-width="2" fill="none")
+                // Colunas
+                line(x1="30" y1="80" x2="30" y2="140")
+                line(x1="60" y1="80" x2="60" y2="140")
+                line(x1="90" y1="80" x2="90" y2="140")
+                line(x1="120" y1="80" x2="120" y2="140")
+                line(x1="150" y1="80" x2="150" y2="140")
+                line(x1="170" y1="80" x2="170" y2="140")
+                
+                // Teto
+                line(x1="20" y1="80" x2="180" y2="80")
+                line(x1="20" y1="140" x2="180" y2="140")
+                
+              // Título no SVG
+              text(x="100" y="200" text-anchor="middle" fill="#d4af37" font-size="16" font-weight="bold")
+                tspan Parthênon
+                tspan(x="100" dy="20") Místico
+
+        .livro-info
+          .livro-detalhes
+            h2 Informações do Livro
+            
+            .detalhe-item
+              span.detalhe-label Autor:
+              span.detalhe-valor Desconhecido da Antiguidade
+            
+            .detalhe-item
+              span.detalhe-label Gênero:
+              span.detalhe-valor Misticismo & História Clássica
+            
+            .detalhe-item
+              span.detalhe-label Período:
+              span.detalhe-valor Antiguidade Clássica
+            
+            .detalhe-item
+              span.detalhe-label Idioma:
+              span.detalhe-valor Português
+            
+            .detalhe-item
+              span.detalhe-label Páginas:
+              span.detalhe-valor 432
+            
+            .avaliacao
+              .estrelas
+                span.estrela ★
+                span.estrela ★
+                span.estrela ★
+                span.estrela ★
+                span.estrela-meia ★
+              span.nota (4.5/5 - 1.250 avaliações)
+
+      .livro-sinopse
+        h2 Sinopse
+        p
+          | "Parthênon Místico" é uma obra fascinante que entrelaça a história clássica da Grécia Antiga 
+          | com elementos de misticismo e espiritualidade. O livro revela os segredos guardados nas colunas 
+          | do Parthênon, explorando os rituais antigos, as filosofias ocultas e os ensinamentos espirituais 
+          | que moldaram a civilização grega.
+        
+        p
+          | Através de uma narrativa envolvente, o autor convida o leitor a uma jornada transcendental pelos 
+          | mistérios da antiguidade, revelando conexões profundas entre a arquitetura sagrada, a astronomia 
+          | e as práticas espirituais que ecoam até os dias de hoje.
+
+      .livro-secoes
+        .secao
+          h3 🏛️ Capítulos Principais
+          ul
+            li Os Segredos do Parthênon
+            li Filosofia e Espiritualidade Grega
+            li Os Rituais Antigos Desvendados
+            li Conexões Cósmicas e Sagradas
+            li O Legado Místico na Modernidade
+
+        .secao
+          h3 ✨ Temas Explorados
+          ul
+            li Mitologia e Misticismo
+            li Arquitetura Sagrada
+            li Conhecimento Hermético
+            li Filosofia Platônica
+            li Práticas Espirituais Ancestrais
+
+      .livro-acoes
+        button.btn.btn-primary Adicionar à Leitura
+        button.btn.btn-secondary Compartilhar
+        button.btn.btn-secondary Mais Informações
