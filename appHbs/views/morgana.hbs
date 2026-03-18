@@ -1,4 +1,21 @@
 <div class="morgana-container">
+  <div class="morgana-links">
+    <p><a href="/morgana/poderes">Ver poderes (array)</a> | <a href="/morgana/temas">Ver temas (array)</a></p>
+    <div class="loop-section">
+      <h3>Habilidades (loop)</h3>
+      <ul>
+        {{#each habilidades}}
+          <li>{{this}}</li>
+        {{/each}}
+      </ul>
+      <h3>Aliados (loop)</h3>
+      <ul>
+        {{#each aliados}}
+          <li>{{this}}</li>
+        {{/each}}
+      </ul>
+    </div>
+  </div>
   <!-- Hero Section -->
   <section class="morgana-hero">
     <div class="hero-background"></div>

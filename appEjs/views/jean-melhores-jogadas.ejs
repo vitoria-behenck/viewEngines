@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title><%= title %></title>
+  <link rel='stylesheet' href='/stylesheets/style.css' />
+</head>
+<body>
+  <div class="subpage-wrapper">
+    <div class="subpage-card">
+      <h1>Melhores jogadas de Jean</h1>
+      <p class="subpage-intro">Array de jogadas carregado pela rota.</p>
+      <ul class="list-group">
+        <% jogadas.forEach(function(jogada) { %>
+          <li class="list-item"><%= jogada %></li>
+        <% }) %>
+      </ul>
+      <p><a class="subpage-back" href="/jean">← Voltar para Jean</a></p>
+    </div>
+  </div>
+</body>
+</html>

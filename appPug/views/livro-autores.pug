@@ -1,0 +1,11 @@
+extends layout
+
+block content
+  .subpage-wrapper
+    .subpage-card
+      h1= title
+      p.subpage-intro Array de autores carregado na rota.
+      .subpage-grid
+        each autor in autores
+          .subpage-pill= autor
+      a.subpage-back(href='/livro') ← Voltar para o livro

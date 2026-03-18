@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title><%= title %></title>
+  <link rel='stylesheet' href='/stylesheets/style.css' />
+</head>
+<body>
+  <div class="subpage-wrapper">
+    <div class="subpage-card">
+      <h1>Estatísticas de Jean</h1>
+      <p class="subpage-intro">Array de estatísticas carregado na rota.</p>
+      <div class="list-group">
+        <% estatisticas.forEach(function(item) { %>
+          <div class="list-item"><span class="key"><%= item.nome %>:</span> <span class="value"><%= item.valor %></span></div>
+        <% }) %>
+      </div>
+      <p><a class="subpage-back" href="/jean">← Voltar para Jean</a></p>
+    </div>
+  </div>
+</body>
+</html>

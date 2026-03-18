@@ -2,10 +2,29 @@ extends layout
 
 block content
   .livro-container
+    .livro-links
+      p
+        a(href='/livro/capitulos') Ver capitulos (array)
+        |  | 
+        a(href='/livro/autores') Ver autores (array)
+      p Capitulos principais:
+      ul
+        each capitulo in capitulos
+          li= capitulo
     .livro-hero
       .hero-content
         h1.livro-titulo Parthenon Místico
         p.livro-subtitulo Uma Jornada pela Antiguidade e o Misticismo
+
+    .loop-section
+      h3 Capítulos (loop)
+      ul
+        each capitulo in capitulos
+          li= capitulo
+      h3 Temas (loop)
+      ul
+        each tema in temas
+          li= tema
 
     .livro-content
       .livro-grid
@@ -104,6 +123,5 @@ block content
             li Práticas Espirituais Ancestrais
 
       .livro-acoes
-        button.btn.btn-primary Adicionar à Leitura
-        button.btn.btn-secondary Compartilhar
-        button.btn.btn-secondary Mais Informações
+        button.btn.btn-primary Saiba mais sobre o autor
+        button.btn.btn-secondary Leia um trecho do livro

@@ -1,0 +1,11 @@
+extends layout
+
+block content
+  .subpage-wrapper
+    .subpage-card
+      h1= title
+      p.subpage-intro Array de capítulos carregado na rota.
+      .subpage-grid
+        each capitulo in capitulos
+          .subpage-pill= capitulo
+      a.subpage-back(href='/livro') ← Voltar para o livro

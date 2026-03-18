@@ -8,6 +8,27 @@
 </head>
 <body>
 <div class="jean-container">
+  <div class="jean-links">
+    <p><a href="/jean/estatisticas">Ver estatísticas (array)</a> | <a href="/jean/melhores-jogadas">Ver melhores jogadas (array)</a></p>
+    <div class="loop-section">
+      <h3>Personagens (loop)</h3>
+      <ul>
+        <% if (nomes && nomes.length) { %>
+          <% nomes.forEach(function(nome) { %>
+            <li><%= nome %></li>
+          <% }) %>
+        <% } %>
+      </ul>
+      <h3>Habilidades (loop)</h3>
+      <ul>
+        <% if (habilidades && habilidades.length) { %>
+          <% habilidades.forEach(function(hab) { %>
+            <li><%= hab %></li>
+          <% }) %>
+        <% } %>
+      </ul>
+    </div>
+  </div>
   <!-- Hero Section -->
   <section class="jean-hero">
     <div class="hero-background"></div>

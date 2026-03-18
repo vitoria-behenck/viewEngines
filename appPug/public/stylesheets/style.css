@@ -285,6 +285,64 @@ a:hover {
   box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
 }
 
+.subpage-wrapper {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: radial-gradient(circle at top, rgba(212, 175, 55, 0.1), rgba(20, 10, 40, 0.95) 50%);
+}
+
+.subpage-card {
+  width: min(860px, 100%);
+  border-radius: 14px;
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  background: rgba(20, 15, 40, 0.95);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  padding: 28px;
+}
+
+.subpage-card h1 {
+  color: #f4d147;
+  margin-bottom: 10px;
+}
+
+.subpage-intro {
+  color: #f0e7b7;
+  margin-bottom: 18px;
+}
+
+.subpage-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.subpage-pill {
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: rgba(212, 175, 55, 0.15);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  color: #fef7c0;
+  font-weight: 600;
+}
+
+.subpage-back {
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid #f4d147;
+  border-radius: 8px;
+  padding: 8px 14px;
+  display: inline-block;
+  background: rgba(212, 175, 55, 0.12);
+}
+
+.subpage-back:hover {
+  background: rgba(212, 175, 55, 0.25);
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .livro-grid {
